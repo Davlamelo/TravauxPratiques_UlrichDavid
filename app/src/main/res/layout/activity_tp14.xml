@@ -1,0 +1,61 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Titre -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Carnet personnel"
+        android:textSize="24sp"
+        android:textStyle="bold"/>
+
+    <!-- Champ Nom -->
+    <EditText
+        android:id="@+id/editNom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nom"
+        android:inputType="text"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Champ Note -->
+    <EditText
+        android:id="@+id/editNote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Note"
+        android:inputType="textMultiLine"
+        android:minLines="4"
+        android:gravity="top"/>
+
+    <!-- Bouton Enregistrer -->
+    <Button
+        android:id="@+id/btnEnregistrer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enregistrer"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Bouton Effacer -->
+    <Button
+        android:id="@+id/btnEffacer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Effacer"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Message de statut -->
+    <TextView
+        android:id="@+id/txtStatut"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>

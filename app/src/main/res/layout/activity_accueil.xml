@@ -103,6 +103,13 @@
             android:layout_height="wrap_content"
             android:text="TP13 - Progression circulaire" />
 
+        <Button
+            android:id="@+id/btnTp14"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP14 - Stockage local" />
+
+
     </LinearLayout>
 
 </ScrollView>
