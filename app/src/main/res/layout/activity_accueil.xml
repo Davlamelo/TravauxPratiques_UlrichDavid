@@ -97,6 +97,11 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="TP12 - Material Design"/>
+        <Button
+            android:id="@+id/btnTp13"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP13 - Progression circulaire" />
 
     </LinearLayout>
 

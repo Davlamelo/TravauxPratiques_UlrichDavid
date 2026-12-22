@@ -1,0 +1,36 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <!-- Titre -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Progression"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center" />
+
+    <!-- Vue personnalisée -->
+    <com.example.travauxpratiques_ulrichdavid.ProgressView
+        android:id="@+id/progressView"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_gravity="center"
+        android:contentDescription="Progression : 0 %" />
+
+    <!-- Bouton d'augmentation -->
+    <Button
+        android:id="@+id/btnAugmenter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Augmenter de 10 %"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

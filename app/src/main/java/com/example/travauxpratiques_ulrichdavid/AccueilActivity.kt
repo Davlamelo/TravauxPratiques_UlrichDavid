@@ -79,5 +79,13 @@ class AccueilActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnTp12).setOnClickListener {
             startActivity(Intent(this, Tp12Activity::class.java))
         }
+
+        // Navigation vers le TP13
+        findViewById<Button>(R.id.btnTp13).setOnClickListener {
+
+            val intent = Intent(this, Tp13Activity::class.java)
+
+            startActivity(intent)
+        }
     }
 }
