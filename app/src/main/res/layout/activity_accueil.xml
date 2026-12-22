@@ -47,5 +47,10 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="TP05"/>
+    <Button
+        android:id="@+id/btnTp11"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TP11 - RecyclerView Catalogue" />
 
 </LinearLayout>

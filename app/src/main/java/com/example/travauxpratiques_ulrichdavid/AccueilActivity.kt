@@ -27,7 +27,8 @@ class AccueilActivity : AppCompatActivity() {
                 WindowInsetsCompat.Type.systemBars()
             )
 
-            val padding = (16 * resources.displayMetrics.density).toInt()
+            val padding =
+                (16 * resources.displayMetrics.density).toInt()
 
             v.setPadding(
                 systemBars.left + padding,
@@ -39,40 +40,39 @@ class AccueilActivity : AppCompatActivity() {
             insets
         }
 
-        // Navigation vers le TP04
+        // TP04
         findViewById<Button>(R.id.btnTp04).setOnClickListener {
-            val intent = Intent(this, MainActivity::class.java)
-            startActivity(intent)
+            startActivity(Intent(this, MainActivity::class.java))
         }
 
-        // Navigation vers le TP05
+        // TP05
         findViewById<Button>(R.id.btnTp05).setOnClickListener {
-            val intent = Intent(this, Tp05Activity::class.java)
-            startActivity(intent)
+            startActivity(Intent(this, Tp05Activity::class.java))
         }
 
-        // Navigation vers le TP07
+        // TP07
         findViewById<Button>(R.id.btnTp07).setOnClickListener {
-            val intent = Intent(this, Tp07Activity::class.java)
-            startActivity(intent)
+            startActivity(Intent(this, Tp07Activity::class.java))
         }
 
-        // Navigation vers le TP08
+        // TP08
         findViewById<Button>(R.id.btnTp08).setOnClickListener {
-            val intent = Intent(this, Tp08Activity::class.java)
-            startActivity(intent)
+            startActivity(Intent(this, Tp08Activity::class.java))
         }
 
-        // Navigation vers le TP09
+        // TP09
         findViewById<Button>(R.id.btnTp09).setOnClickListener {
-            val intent = Intent(this, Tp09Activity::class.java)
-            startActivity(intent)
+            startActivity(Intent(this, Tp09Activity::class.java))
         }
 
-        // Navigation vers le TP10
+        // TP10
         findViewById<Button>(R.id.btnTp10).setOnClickListener {
-            val intent = Intent(this, Tp10Activity::class.java)
-            startActivity(intent)
+            startActivity(Intent(this, Tp10Activity::class.java))
+        }
+
+        // TP11
+        findViewById<Button>(R.id.btnTp11).setOnClickListener {
+            startActivity(Intent(this, Tp11Activity::class.java))
         }
     }
 }
