@@ -1,0 +1,51 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <!-- Titre -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Compteur"
+        android:textSize="24sp" />
+
+    <!-- Valeur du compteur -->
+    <TextView
+        android:id="@+id/txtCompteur"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textSize="48sp"
+        android:gravity="center" />
+
+    <!-- Bouton Plus -->
+    <Button
+        android:id="@+id/btnPlus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="+1"
+        android:layout_marginTop="8dp" />
+
+    <!-- Bouton Moins -->
+    <Button
+        android:id="@+id/btnMoins"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="−1"
+        android:layout_marginTop="8dp" />
+
+    <!-- Bouton Réinitialiser -->
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Réinitialiser"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
