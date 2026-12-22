@@ -1,56 +1,103 @@
 
-<LinearLayout
+<ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
+    android:fillViewport="true"
     android:padding="16dp">
 
-    <TextView
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Travaux pratiques"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:layout_marginBottom="12dp"/>
+        android:orientation="vertical">
 
-    <Button
-        android:id="@+id/btnTp01"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="TP01"
-        android:enabled="false"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Travaux pratiques"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
 
-    <Button
-        android:id="@+id/btnTp02"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="TP02"
-        android:enabled="false"/>
+        <!-- TP01 à TP03 : exercices console -->
+        <Button
+            android:id="@+id/btnTp01"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP01"
+            android:enabled="false"/>
 
-    <Button
-        android:id="@+id/btnTp03"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="TP03"
-        android:enabled="false"/>
+        <Button
+            android:id="@+id/btnTp02"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP02"
+            android:enabled="false"/>
 
-    <Button
-        android:id="@+id/btnTp04"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="TP04"/>
+        <Button
+            android:id="@+id/btnTp03"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP03"
+            android:enabled="false"/>
 
-    <Button
-        android:id="@+id/btnTp05"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="TP05"/>
-    <Button
-        android:id="@+id/btnTp11"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="TP11 - RecyclerView Catalogue" />
+        <!-- TP04 -->
+        <Button
+            android:id="@+id/btnTp04"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP04 - Carte étudiante"/>
 
-</LinearLayout>
+        <!-- TP05 -->
+        <Button
+            android:id="@+id/btnTp05"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP05 - Tableau de bord"/>
+
+        <!-- TP07 -->
+        <Button
+            android:id="@+id/btnTp07"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP07 - Compteur"/>
+
+        <!-- TP08 -->
+        <Button
+            android:id="@+id/btnTp08"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP08 - Inscription"/>
+
+        <!-- TP09 -->
+        <Button
+            android:id="@+id/btnTp09"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP09 - Profil étudiant"/>
+
+        <!-- TP10 -->
+        <Button
+            android:id="@+id/btnTp10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP10 - Gestion des groupes"/>
+
+        <!-- TP11 -->
+        <Button
+            android:id="@+id/btnTp11"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP11 - RecyclerView"/>
+
+        <!-- TP12 -->
+        <Button
+            android:id="@+id/btnTp12"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP12 - Material Design"/>
+
+    </LinearLayout>
+
+</ScrollView>

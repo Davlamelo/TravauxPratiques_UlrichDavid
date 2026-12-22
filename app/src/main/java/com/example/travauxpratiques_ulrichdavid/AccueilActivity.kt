@@ -74,5 +74,10 @@ class AccueilActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnTp11).setOnClickListener {
             startActivity(Intent(this, Tp11Activity::class.java))
         }
+
+        // TP12
+        findViewById<Button>(R.id.btnTp12).setOnClickListener {
+            startActivity(Intent(this, Tp12Activity::class.java))
+        }
     }
 }
