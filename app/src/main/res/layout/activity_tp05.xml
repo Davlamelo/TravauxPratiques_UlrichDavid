@@ -1,0 +1,87 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Titre principal -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gestion des étudiants"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!-- En-tête avec FrameLayout -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="#E8E0F0"
+        android:layout_marginTop="10dp"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CI 2"
+            android:textStyle="bold"
+            android:layout_gravity="top|start" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tableau de bord"
+            android:layout_gravity="bottom|start" />
+
+    </FrameLayout>
+
+    <!-- Grille des actions -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:layout_marginTop="10dp">
+
+        <Button
+            android:id="@+id/btnEtudiants"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:text="Étudiants" />
+
+        <Button
+            android:id="@+id/btnGroupes"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:text="Groupes" />
+
+        <Button
+            android:id="@+id/btnNotes"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:text="Notes" />
+
+        <Button
+            android:id="@+id/btnAbsences"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:text="Absences" />
+
+    </GridLayout>
+
+    <!-- Résultat -->
+    <TextView
+        android:id="@+id/txtResultat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sélectionner une rubrique."
+        android:textSize="24sp"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>
